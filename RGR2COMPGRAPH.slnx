@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RGR2COMPGRAPH/RGR2COMPGRAPH.vcxproj" Id="3bc7d196-3d69-4787-b4d6-666603717f92" />
+</Solution>
